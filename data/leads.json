@@ -28606,5 +28606,33 @@
     "addedBy": "auto",
     "priorityTier": "unclassified",
     "qualificationStatus": "Needs verification \u2014 not qualified"
+  },
+  {
+    "company": "SFP Tech",
+    "industry": "Manufacturing",
+    "training": null,
+    "score": 60,
+    "brief": "SFP Tech reported strong Q3 earnings driven by manufacturing demand.",
+    "signal": "Manufacturing business",
+    "fitNote": "Independent manufacturing firm showing growth; size needs verification but fits profile of potential SME.",
+    "levySignal": "unclear",
+    "sizeTier": "Unknown",
+    "accessNote": null,
+    "contactName": null,
+    "contactRole": null,
+    "phone": null,
+    "email": null,
+    "sourceLabel": "KLSE Screener",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR2owMTBWaENwa1BTcFVXVm5DRUp1ZDQ2WS1vbXlrbTlpck8xMFZYQTAtemJfQV9OWkFXbUxfS2ZJdGVGTllRbDlzRHJNZU96Umh1aVdHMEhralFNaVhMM3NnWm1kWUlrbzFCNjNNdzgxN0RCTVZCTVNEUXMxYXJJeG5zWWxPUjZDZFZQQTlTYXozY004TEFSbGRaRVRMdUI2bUYwQjRTWjU2Zk1LTjExMEUtUUFEV3Vxb1BfenFkUUFOUEE1cHpFbzNlMmcyOXVzZ3BNRw?oc=5",
+    "dealValue": null,
+    "fullBrief": "SFP Tech's Q3 earnings surge eightfold to RM5.81mil on stronger manufacturing demand.",
+    "sizeEvidence": "",
+    "levyEvidence": "",
+    "id": "19134d62bb",
+    "days": 0,
+    "_dateFound": "2026-11-23",
+    "addedBy": "auto",
+    "priorityTier": "unclassified",
+    "qualificationStatus": "Needs verification \u2014 not qualified"
   }
 ]

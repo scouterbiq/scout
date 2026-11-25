@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-24",
-  "rawArticles": 291,
-  "uniqueArticles": 241,
+  "date": "2026-11-25",
+  "rawArticles": 286,
+  "uniqueArticles": 234,
   "newEmployerRecords": 0,
-  "uniqueEmployerNamesLast7Days": 7,
+  "uniqueEmployerNamesLast7Days": 6,
   "publicEvidenceShortlist": 301,
   "screeningErrors": [
     "Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."

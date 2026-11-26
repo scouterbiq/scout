@@ -28634,5 +28634,33 @@
     "addedBy": "auto",
     "priorityTier": "unclassified",
     "qualificationStatus": "Needs verification \u2014 not qualified"
+  },
+  {
+    "company": "FOZ One",
+    "industry": "Manufacturing",
+    "training": "",
+    "score": 60,
+    "brief": "FOZ One is exploring the future of smart manufacturing in Malaysia.",
+    "signal": "The company is engaged in smart manufacturing, which is a sector where SMEs often seek training for workforce upskilling.",
+    "fitNote": "Fits the manufacturing SME profile; size and levy status are currently unknown.",
+    "levySignal": "unclear",
+    "sizeTier": "Unknown",
+    "accessNote": "",
+    "contactName": "",
+    "contactRole": "",
+    "phone": "",
+    "email": "",
+    "sourceLabel": "NST Online",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSF9PYWo0dGFsUnRhVzJQS0x0eTN4bWZ3dGJDbXowZlhlM1NJTGpwUU5QTWt2OFl1OE1QYTFMOGJiRERkU25BenhPejhFZWJXU2RsMUVkWG1hUS1lYTZ3TDZJYU9BU0swMWlpeFdzV05ETmxpSFVGX01ELVhac1JUUFhYdVBIYUFERGxwQWJGblVGSjZ2bzJYWXFrbVpkMUZHWDVV0gGjAUFVX3lxTFBIX09hajR0YWxSdGFXMlBLTHR5M3htZnd0YkNtejBmWGUzU0lManBRTlBNa3Y4WXU4TVBhMUw4YmJERGRTbkF6eE96OEVlYldTZGwxRWRYbWFRLWVhNndMNklhT0FTSzAxaWl4V3NXTkRObGlIVUZfTUQtWFpzUlRQWFh1UEhhQUREbHBBYkZuVUZKNnZvMlhZcWttWmQxRkdYNVU?oc=5",
+    "dealValue": "",
+    "fullBrief": "FOZ One explores future of smart manufacturing",
+    "sizeEvidence": "",
+    "levyEvidence": "",
+    "id": "4dce3138b7",
+    "days": 0,
+    "_dateFound": "2026-11-26",
+    "addedBy": "auto",
+    "priorityTier": "unclassified",
+    "qualificationStatus": "Needs verification \u2014 not qualified"
   }
 ]

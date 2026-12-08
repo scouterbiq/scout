@@ -29334,5 +29334,33 @@
     "addedBy": "auto",
     "priorityTier": "unclassified",
     "qualificationStatus": "Needs verification \u2014 not qualified"
+  },
+  {
+    "company": "Kobay Technology Bhd",
+    "industry": "Manufacturing",
+    "training": null,
+    "score": 40,
+    "brief": "Kobay Technology is selling a 30% stake in its subsidiary Innospec to Ennoconn.",
+    "signal": null,
+    "fitNote": "Listed on Bursa Malaysia, therefore excluded as per instructions.",
+    "levySignal": "unclear",
+    "sizeTier": "Unknown",
+    "accessNote": null,
+    "contactName": null,
+    "contactRole": null,
+    "phone": null,
+    "email": null,
+    "sourceLabel": "KLSE Screener",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbDFBakM2UkpGdEVOSzNEQldYQ2tYWmpOVHRPMk01dGg5bjVsQ0xmejlZd3BMZUh6MDV0NGVWdXhBQWFmbDhwYW5ZR1pyeWlYUGplaUdzZ1NoUWFtSUdjdGxFV3lCZ0pQZ3JCeDBkeHotektNVzJjLWZ3REozdVBPX1FSOUJfOC1Scmp2WUpBSE1pZmZfczExUmRnNlE4V1VRRjRXYU9GOG9wRm1fc19tZzhKOVBuVndrRE9vbjNEVnhhbk0?oc=5",
+    "dealValue": "",
+    "fullBrief": "Kobay to sell 30pct stake in Innospec to Foxconn-linked Ennoconn for RM6mil",
+    "sizeEvidence": "",
+    "levyEvidence": "",
+    "id": "f535d1876a",
+    "days": 0,
+    "_dateFound": "2026-12-08",
+    "addedBy": "auto",
+    "priorityTier": "unclassified",
+    "qualificationStatus": "Needs verification \u2014 not qualified"
   }
 ]

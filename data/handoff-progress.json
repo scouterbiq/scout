@@ -1,10 +1,10 @@
 {
   "checkedAt": "2026-11-18",
   "monthlyTarget": 100,
-  "month": "2026-11",
-  "newReadyThisMonth": 151,
-  "shortfall": 0,
-  "totalReady": 296,
+  "month": "2026-12",
+  "newReadyThisMonth": 0,
+  "shortfall": 100,
+  "totalReady": 225,
   "totalProspects": 769,
   "newPriorityResearchCandidates": [
     "Benithem Sdn Bhd",
@@ -50,8 +50,8 @@
     "Cape EMS"
   ],
   "readinessRequirements": [
-    "Published public SME-size and ownership context",
-    "Published company business contact route with source",
+    "Published SME evidence and evidence of at least 11 employees",
+    "Published business email address or phone number with source URL",
     "Malaysia location, industry and suggested training fit"
   ],
   "notGuaranteed": [
@@ -61,7 +61,7 @@
     "Email delivery or telephone response",
     "HRD Corp employer registration or available levy balance"
   ],
-  "status": "151/100 new handoff-ready SME leads this month; target exceeded by 51. Continue beyond target. Unknown levy status did not block any lead.",
+  "status": "0 eligible new handoff leads for December. Website eligibility reviewed on 9 December.",
   "hrdCorpRequired": false,
   "hrdCorpRole": "Optional side bonus",
   "providerExclusionsReopened": 6,
@@ -69,7 +69,7 @@
   "totalExcluded": 26,
   "trainingProviderPartners": 70,
   "qualificationScope": "SME Corp criteria use turnover OR full-time employees; manufacturing threshold ≤RM50m turnover OR ≤200 employees, services/other sectors ≤RM20m turnover OR ≤75 employees. This run used current public employee-range evidence as a conservative screen plus ownership context. Public-source screening is not formal SME certification or a full SSM shareholding audit.",
-  "totalSMEQualified": 301,
+  "totalSMEQualified": 227,
   "unresolvedSMEEvidence": 471,
   "lastRun": {
     "date": "2026-11-18",
@@ -225,7 +225,7 @@
     "Selangor",
     "Kuala Lumpur"
   ],
-  "totalQualifiedBriefingLeads": 301,
+  "totalQualifiedBriefingLeads": 227,
   "unresolvedSMEEvidenceCountMethod": "Recalculated from all current unresolved/source-unavailable/historical-award/ownership statuses; contact-only pending records with supported SME size are counted separately.",
   "qualifiedWithoutPublishedContact": [
     "Dedinet (Malaysia) Sdn Bhd",
@@ -242,5 +242,21 @@
   ],
   "qualifiedWithNonBusinessContact": [
     "JET Engineering Solutions Sdn Bhd — recruitment email only; not confirmed for business enquiries"
-  ]
+  ],
+  "eligibilityReview": {
+    "checkedAt": "2026-12-09",
+    "minimumEmployees": 11,
+    "businessEmailOrPhoneRequired": true,
+    "archivedResearchFile": "research-hold-2026-12-09.json",
+    "eligibleHandoffByMonth": {
+      "2026-10": 112,
+      "2026-11": 113
+    },
+    "previousProgress": {
+      "month": "2026-11",
+      "newReadyThisMonth": 151,
+      "shortfall": 0,
+      "status": "151/100 new handoff-ready SME leads this month; target exceeded by 51. Continue beyond target. Unknown levy status did not block any lead."
+    }
+  }
 }

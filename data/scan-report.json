@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-08",
-  "rawArticles": 284,
-  "uniqueArticles": 223,
-  "newEmployerRecords": 1,
-  "uniqueEmployerNamesLast7Days": 16,
+  "date": "2026-12-09",
+  "rawArticles": 152,
+  "uniqueArticles": 128,
+  "newEmployerRecords": 0,
+  "uniqueEmployerNamesLast7Days": 12,
   "publicEvidenceShortlist": 304,
-  "screeningErrors": [],
+  "screeningErrors": [
+    "Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+  ],
   "note": "SME evidence is required. HRD Corp participation is optional; confirm balance and delivery route only for levy-funded offers."
 }

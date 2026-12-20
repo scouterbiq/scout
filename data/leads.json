@@ -22257,5 +22257,33 @@
     "addedBy": "auto",
     "priorityTier": "unclassified",
     "qualificationStatus": "Needs verification \u2014 not qualified"
+  },
+  {
+    "company": "Che Mat Sate Warisan",
+    "industry": "Food & Beverage",
+    "training": "",
+    "score": 40,
+    "brief": "A home-based business looking to expand nationwide.",
+    "signal": "",
+    "fitNote": "Small business transitioning from home-based to larger scale; fits SME profile.",
+    "levySignal": "unclear",
+    "sizeTier": "SME",
+    "accessNote": "",
+    "contactName": "",
+    "contactRole": "",
+    "phone": "",
+    "email": "",
+    "sourceLabel": "Newswav",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdzl0eXc2OG9pV0pBdEJZaVFsRkZoalZmN0d6XzVVdUR1SHlfd1hNVkJ1eURXbHpWWFNaQ3pickNTSW9OU05ZRS1ZcHBMdVNjdEs3YXRxY0cwZnBjTHMybktGSDM5d0xiM2FESzBSMjJYTVEtTU4xNndOcHhTNnFjSlhoZ3lZMElZbEY0enBTZlBDUERsZkxUVzQzdUhRNTFvQVRWclhIQ2hqNDd5NTJuSmJHZWQ1UQ?oc=5",
+    "dealValue": "",
+    "fullBrief": "From a home-based business, Che Mat Sate Warisan now eyes nationwide market expansion",
+    "sizeEvidence": "From a home-based business",
+    "levyEvidence": "",
+    "id": "a24d75d5fd",
+    "days": 0,
+    "_dateFound": "2026-12-20",
+    "addedBy": "auto",
+    "priorityTier": "top",
+    "qualificationStatus": "SME evidence-backed \u2014 HRD Corp participation optional"
   }
 ]

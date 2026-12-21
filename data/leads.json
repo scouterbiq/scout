@@ -22285,5 +22285,33 @@
     "addedBy": "auto",
     "priorityTier": "top",
     "qualificationStatus": "SME evidence-backed \u2014 HRD Corp participation optional"
+  },
+  {
+    "company": "CCC Chicken And Burger",
+    "industry": "Food & Beverage",
+    "training": null,
+    "score": 40,
+    "brief": "A local food business targeting nationwide expansion through a licensing programme.",
+    "signal": "Independent business",
+    "fitNote": "Small-scale food service business suitable for business development training.",
+    "levySignal": "unclear",
+    "sizeTier": "SME",
+    "accessNote": null,
+    "contactName": null,
+    "contactRole": null,
+    "phone": null,
+    "email": null,
+    "sourceLabel": "Bernama",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3NmFPdFhucU04RFp4M3MtcWthYmJ4dGszWUllSDFhdkI4MkphVjhwZnQ2ZWxhcmlvT2F1LTlJZm81U1VnQVdya2ROZExxcjBlT1NqUHdRYnZqZw?oc=5",
+    "dealValue": null,
+    "fullBrief": "CCC Chicken And Burger Targets Nationwide Expansion Through Licensing Programme",
+    "sizeEvidence": "Targets Nationwide Expansion Through Licensing Programme",
+    "levyEvidence": "",
+    "id": "f5d8892725",
+    "days": 0,
+    "_dateFound": "2026-12-21",
+    "addedBy": "auto",
+    "priorityTier": "top",
+    "qualificationStatus": "SME evidence-backed \u2014 HRD Corp participation optional"
   }
 ]

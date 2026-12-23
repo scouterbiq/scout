@@ -22397,5 +22397,33 @@
     "addedBy": "auto",
     "priorityTier": "unclassified",
     "qualificationStatus": "Needs verification \u2014 not qualified"
+  },
+  {
+    "company": "Exabytes",
+    "industry": "Digital Technology",
+    "training": "AI adoption and digital transformation",
+    "score": 60,
+    "brief": "Exabytes is a digital service provider focusing on SME digital transformation and AI adoption.",
+    "signal": "The company provides digital services and tools to SMEs.",
+    "fitNote": "Exabytes serves the SME market and has leadership involved in SME digital advocacy.",
+    "levySignal": "unclear",
+    "sizeTier": "Unknown",
+    "accessNote": "",
+    "contactName": "Chan Kee Siak",
+    "contactRole": "CEO",
+    "phone": "",
+    "email": "",
+    "sourceLabel": "TNGlobal",
+    "sourceUrl": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQWNHbEVWOWFhSVNGM3NpNGtYZy1CeGVGa0JGcXJNZ0RvTF94UHAwTkE1NzM3UENENDdtUy1DM2sxY0ltZEZoeFZlU1NmR3BpLWtxbTVIRHpLMTFYYkYwTGhxaG5pT1MzWUdmRW1NTXBtMnhGeU1QZTRhMFpKREUyVkV3OA?oc=5",
+    "dealValue": "",
+    "fullBrief": "Exabytes\u2019 Chan Kee Siak on measuring SME AI adoption beyond tool purchases [Q&A]",
+    "sizeEvidence": "",
+    "levyEvidence": "",
+    "id": "ee1afa91ff",
+    "days": 0,
+    "_dateFound": "2026-12-23",
+    "addedBy": "auto",
+    "priorityTier": "unclassified",
+    "qualificationStatus": "Needs verification \u2014 not qualified"
   }
 ]

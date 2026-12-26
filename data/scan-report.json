@@ -1,10 +1,12 @@
 {
-  "date": "2026-12-25",
-  "rawArticles": 218,
-  "uniqueArticles": 159,
-  "newEmployerRecords": 3,
-  "uniqueEmployerNamesLast7Days": 13,
+  "date": "2026-12-26",
+  "rawArticles": 213,
+  "uniqueArticles": 153,
+  "newEmployerRecords": 0,
+  "uniqueEmployerNamesLast7Days": 9,
   "publicEvidenceShortlist": 233,
-  "screeningErrors": [],
+  "screeningErrors": [
+    "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
+  ],
   "note": "SME evidence is required. HRD Corp participation is optional; confirm balance and delivery route only for levy-funded offers."
 }

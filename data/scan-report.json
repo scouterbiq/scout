@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-29",
-  "rawArticles": 171,
-  "uniqueArticles": 122,
+  "date": "2026-12-30",
+  "rawArticles": 184,
+  "uniqueArticles": 141,
   "newEmployerRecords": 0,
-  "uniqueEmployerNamesLast7Days": 7,
+  "uniqueEmployerNamesLast7Days": 6,
   "publicEvidenceShortlist": 233,
   "screeningErrors": [
-    "Gemini HTTP 503: This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later."
+    "HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=60)"
   ],
   "note": "SME evidence is required. HRD Corp participation is optional; confirm balance and delivery route only for levy-funded offers."
 }
